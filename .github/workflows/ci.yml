@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv run --with pytest pytest -q tests
+      - name: shellcheck
+        run: shellcheck claude/hooks/*.sh install.sh
+      - name: install.sh into a scratch repo
+        run: |
+          git init -q /tmp/demo && ./install.sh /tmp/demo
+          test -x /tmp/demo/.claude/hooks/guard-bash.py
+          test -f /tmp/demo/.github/copilot-instructions.md
