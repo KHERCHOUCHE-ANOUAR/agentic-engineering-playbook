@@ -31,12 +31,12 @@ git clone https://github.com/KHERCHOUCHE-ANOUAR/agentic-engineering-playbook
 Read **[docs/strategy.md](docs/strategy.md)**: which agent for which job, guardrails as code,
 skills, independent review, eval-driven changes, and supervising long runs from my phone with Codync.
 
-## Used in
-- [mawid](https://github.com/KHERCHOUCHE-ANOUAR/mawid): agentic AI receptionist
-- [waraq](https://github.com/KHERCHOUCHE-ANOUAR/waraq): document-intelligence pipeline
-- [maarifa](https://github.com/KHERCHOUCHE-ANOUAR/maarifa): agentic RAG with an eval lab
-- [tasdiq](https://github.com/KHERCHOUCHE-ANOUAR/tasdiq): COD order-confirmation and fraud agent
-- [raya](https://github.com/KHERCHOUCHE-ANOUAR/raya): multi-agent marketing studio
+## Used in (private repositories, walkthrough on request)
+- **mawid** (private): agentic AI receptionist
+- **waraq** (private): document-intelligence pipeline
+- **maarifa** (private): agentic RAG with an eval lab
+- **tasdiq** (private): COD order-confirmation and fraud agent
+- **raya** (private): multi-agent marketing studio
 
 ---
 By **Dr. Anouar Kherchouche**, AI engineer and architect. Available for freelance work: agentic AI,
